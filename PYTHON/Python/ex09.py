@@ -1,6 +1,6 @@
 nome = "Hidan"  #String (Caracteres)
-idade = 22      #int (numeros inteiros)
-altura = 1,78   #Flot (numeros reais)
+idade = 22      #int (numeros inteiros) 23
+altura = 1,78   #Flot (numeros reais) 13.14
 ativo = True    #boolean (verdadeiro)
 
 # para mostrar na tela precisamos do PRINT() e concatenar ( , ou +)
