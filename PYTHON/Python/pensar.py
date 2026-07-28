@@ -8,3 +8,6 @@ idade = int(input("Insira a sua idd atual."))
 anoNasc = 2026 + idade
 print("O ano que vc nasceu é: ", anoNasc)
 
+
+#https://colab.research.google.com/drive/1_-JQknn9HBj2P9xQsKGnFW5lXDrBwGyM#scrollTo=x1V7cYqeK7RJ
+
